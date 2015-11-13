@@ -1,5 +1,3 @@
-# Examples
-
 ## A simple oxide heterostructure
 
 ![pseudocubic LaVO₃|SrTiO₃ heterostructure](http://i.imgur.com/AOlShL5.png)
