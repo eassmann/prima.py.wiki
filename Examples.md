@@ -19,3 +19,15 @@ Created using the options
 ```
 prima.py -OHelvetica -T5 -t0 -S14 -KLu -e -10.5 -E 11.5 Ni1:tot:0,1.5,0 Ni2:tot:.1,.2,2:.5 O:tot:1.5,0,0 -D2.5 -A1 -X340 -Y550
 ```
+
+## Combining spins
+
+To illustrate the two spin-combination options `--mix-spins` and `--join-spins`, we use ferromagnetic Fe.  Here, `--join-spins` shows both ↑ and ↓ bands, while `--mix-spins` is quite meaningless.
+
+![FM Fe with --join-spins](http://i.imgur.com/Wwl8xiA.png)
+![Fm Fe with --mix-spins](http://i.imgur.com/UMr7wqP.png)
+
+Created using the options (for `--join-spins`)
+```
+prima.py -j all↑:tot:1,0,0:1:up all↓:tot:-1,0,0:-1:'dn        --join-spins' -e -9 -E 10 -D 1 -X 260 -Y 300
+```
