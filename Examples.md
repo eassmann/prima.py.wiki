@@ -1,3 +1,5 @@
+This page is for example plots.  If you have a nice plot made with `prima.py` that would add something to this collection, feel free to add it (you need a GitHub account).
+
 ## A simple oxide heterostructure
 
 ![pseudocubic LaVO₃|SrTiO₃ heterostructure](http://i.imgur.com/AOlShL5.png)
