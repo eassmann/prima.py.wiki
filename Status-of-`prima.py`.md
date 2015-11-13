@@ -1,5 +1,5 @@
-* caveat: multiple atoms of different symmetry, “same” orbital
+This package is fairly feature-complete — it does most of what I want it to do and
+think it can reasonably be expected to do. See [Issues](https://github.com/eassmann/prima.py/issues)
+for open bugs and feature ideas.
 
-Peter's ideas:
-
-* up / dn together -- make this work when the energies are different
+On the other hand, the package is still young and suggestions are invited, preferably also through [Issues](https://github.com/eassmann/prima.py/issues).
