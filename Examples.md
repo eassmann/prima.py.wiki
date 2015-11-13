@@ -11,7 +11,7 @@ prima.py V:dxy&dxz&dyz:3,0,0:3:V-t2g Ti:dxy&dxz&dyz:0,0,3:3:Ti-t2g -L -o prima.p
 
 ## Antiferromagnetic NiO
 
-![AFM NiO in GGA (U=0)](http://i.imgur.com/lrIvtli.png) ![AFM NiO in GGA+U (U=7eV)](http://i.imgur.com/ncB4y8z.png)
+![AFM NiO in GGA (U=0)](http://i.imgur.com/lrIvtli.png)![AFM NiO in GGA+U (U=7eV)](http://i.imgur.com/ncB4y8z.png)
 
 Antiferromagnetic nickel oxide (one spin channel) in GGA and GGA+U with U=7eV (Fermi level shifted for better comparison).
 
