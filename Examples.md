@@ -29,5 +29,5 @@ To illustrate the two spin-combination options `--mix-spins` and `--join-spins`,
 
 Created using the options (for `--join-spins`)
 ```
-prima.py -j all↑:tot:1,0,0:1:up all↓:tot:-1,0,0:-1:'dn        --join-spins' -e -9 -E 10 -D 1 -X 260 -Y 300
+prima.py -j all↑:tot:1,0,0:1:up all↓:tot:-1,0,0:-1:dn --join-spins -e -9 -E 10 -D 1 -X 260 -Y 300
 ```
