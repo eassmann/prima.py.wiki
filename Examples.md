@@ -22,7 +22,7 @@ prima.py -OHelvetica -T5 -t0 -S14 -KLu -e -10.5 -E 11.5 Ni1:tot:0,1.5,0 Ni2:tot:
 
 ## Combining spins
 
-To illustrate the two spin-combination options `--mix-spins` and `--join-spins`, we use ferromagnetic Fe.  Here, `--join-spins` shows both ↑ and ↓ bands, while `--mix-spins` is quite meaningless.
+To illustrate the two [spin-combination options](https://github.com/eassmann/prima.py#mixing-spins) `--mix-spins` and `--join-spins`, we use ferromagnetic Fe.  Here, `--join-spins` shows both ↑ and ↓ bands, while `--mix-spins`, which shows only the ↓ bands, is quite meaningless.
 
 ![FM Fe with --join-spins](http://i.imgur.com/d0PN24c.png)
 ![Fm Fe with --mix-spins](http://i.imgur.com/Z4GXZtg.png)
